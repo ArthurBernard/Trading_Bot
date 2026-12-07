@@ -3,12 +3,12 @@
 This folder is an **orientation pack written for Claude Code** (not end users). Its
 only job is to give an agent a fast, faithful overview of the repository: what
 exists, how it fits together, why it was built that way, and what is and isn't
-done. The authoritative working rules live in the repo-root `CLAUDE.md`.
+done. The authoritative working rules live in the repo-root `AGENTS.md`.
 
-> **Relationship to `CLAUDE.md`**: `CLAUDE.md` is the source of truth for
+> **Relationship to `AGENTS.md`**: `AGENTS.md` is the source of truth for
 > *commands, the layer map, and the hard invariants you must not regress*. This
 > folder is the *narrative and depth* around it. When the two disagree, trust
-> `CLAUDE.md` and fix this folder.
+> `AGENTS.md` and fix this folder.
 
 > **Rewrite complete through the MVP.** The hexagonal layers exist natively
 > (domain, transport, brokers, storage, application, interfaces). The pre-2026

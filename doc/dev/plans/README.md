@@ -82,7 +82,7 @@ if a non-trivial decision was made; status/roadmap edits).
 
 ## Complexity → execution model
 
-**This repo runs every leaf on `opus`** (maintainer preference — see `CLAUDE.md`).
+**This repo runs every leaf on `opus`** (maintainer preference — see `AGENTS.md`).
 The `complexity` tag below records **effort/risk** and orders the queue, but the
 execution model is `opus` regardless — the model column is the upstream default,
 overridden here:

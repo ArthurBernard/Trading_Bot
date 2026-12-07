@@ -62,7 +62,7 @@ doc/dev/             # this developer brief + plan trees
 strategies/          # example strategy folders (gitignored, local-only)
 data_base/           # example data fixtures (pre-2026)
 execution_scripts/   # pre-2026 shell launchers
-CLAUDE.md            # authoritative working rules
+AGENTS.md            # authoritative working rules
 pyproject.toml       # packaging + tooling config
 ```
 

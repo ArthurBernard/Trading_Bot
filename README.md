@@ -62,7 +62,7 @@ mypy trading_bot/           # types
 ```
 
 The repo follows a tooled dev loop (`/pick-task → /plan → /execute-leaf →
-/finish-task → /release`); see [`CLAUDE.md`](CLAUDE.md) and
+/finish-task → /release`); see [`AGENTS.md`](AGENTS.md) and
 [`doc/dev/`](doc/dev/) for the full developer brief and conventions.
 
 ## Disclaimer
