@@ -2,7 +2,7 @@
 
 The third pillar alongside **dccd** (market data) and **fynance** (research /
 signals): it runs strategies live, routes and manages orders across exchanges,
-and tracks positions / PnL / risk. Hexagonal, async-first — see ``CLAUDE.md``
+and tracks positions / PnL / risk. Hexagonal, async-first — see ``AGENTS.md``
 and ``doc/dev/`` for the architecture and the developer brief.
 
 The pre-2026 implementation lives in git history only (no in-tree legacy
